@@ -1,22 +1,19 @@
 ## Hi, I'm Ahmed Salem
-Software Engineer. Coder by day, Gamer by night, Tech Enthusiast, Professional Wrestling super Fan. <a class="email" href="https://x.com/AhmedSalem_Mask" target="_blank">#TechInnovator</a><br>
-My journey in the tech world has equipped me with a diverse skill set, allowing me to create impactful software that enhances user experiences.<br><br>
-Worked on more than 270+ projects in the last 19 years on a multitude of web based Projects.
-I put to good use on every project I work on. <br><br>Beyond coding, I’m continually exploring the latest trends in the tech landscape.<br><br>
+I’m Ahmed Salem, a Software Engineer Skilled in Front-end & Back-end Frameworks, API integration, Mobile apps Development, Performance Optimization With a Proven Ability to Deliver Scalable, Reliable and Secure Web-based Applications. <a class="email" href="https://x.com/AhmedSalem_Mask" target="_blank">#TechInnovator</a>  <a class="email" href="https://x.com/AhmedSalem_Mask" target="_blank">#TechEnthusiast</a><br><br>
+Worked on more than 270+ projects in the last 19 years on a multitude of web based Projects.<br><br>
+My experience has provided me with the innovative and technical skills necessary to successfully provide multifaceted technical solutions across a wide range of software platforms. <br><br>
 Highly experienced in:<br>
-- Front-end Development.<br>
-- Back-end Development.<br>
+- Front-end, Back-end Development.<br>
 - WordPress, Joomla, OpenCart (Themes, Plugins Development).<br>
-- Websites, Forums, Blogs, Development, Design and Customization.<br>
+- Websites, Forums, Blogs Development, Design and Customization.<br>
 - E-Commerce Solutions.<br>
-- Custom PHP Web application Development.<br>
+- Custom PHP Web App Development.<br>
 - Android, IOS Apps Development.<br>
 - User interface Development.<br>
 - SQL integration.<br>
 - API integration.<br>
 - Git workflow management.<br>
-- Code review.<br>
-- Code documentation.<br>
+- Code Review and Documentation.<br>
 - PHP, Flutter, Kotlin, Dart, j-Query, HTML5, CSS3, Git, SQL, API.<br>
 
 ## Connect me  
