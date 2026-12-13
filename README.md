@@ -40,6 +40,12 @@ Highly experienced in:<br>
 <a href="https://www.linkedin.com/in/ahmedmohamedsalem" target="_blank">
 <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
 </a>
+ <a href="https://mastodon.social/@AhmedSalemmask" target="_blank">
+<img src=https://img.shields.io/badge/-MASTODON-%232B90D9.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=MASTODON style="margin-bottom: 5px;" />
+</a>
+ <a href="https://mastodon.social/@ahmedsalem" target="_blank">
+<img src=https://img.shields.io/badge/-MASTODON-%232B90D9.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=MASTODON style="margin-bottom: 5px;" />
+</a>
 </div>   
 <br/>  
 
