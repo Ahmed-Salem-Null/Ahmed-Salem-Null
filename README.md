@@ -40,9 +40,6 @@ Highly experienced in:<br>
 <a href="https://www.linkedin.com/in/ahmedmohamedsalem" target="_blank">
 <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
 </a>
- <a href="https://mastodon.social/@AhmedSalemmask" target="_blank">
-<img src=https://img.shields.io/badge/-MASTODON-%232B90D9.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=MASTODON style="margin-bottom: 5px;" />
-</a>
  <a href="https://mastodon.social/@ahmedsalem" target="_blank">
 <img src=https://img.shields.io/badge/-MASTODON-%232B90D9.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=MASTODON style="margin-bottom: 5px;" />
 </a>
@@ -52,4 +49,5 @@ Highly experienced in:<br>
 ![Languages and Tools](https://skillicons.dev/icons?i=html,css,php,laravel,phpstorm,less,sass,jquery,bootstrap,windicss,tailwindcss,redux,materialui,mysql,postgresql,sqlite,mongodb,dart,kotlin,flutter,github,gitlab,gradle,git,markdown,figma,firebase,wordpress,androidstudio,atom,heroku,idea,eclipse,ubuntu,docker,aws,gcp,stackoverflow,devto,mastodon,codepen,webflow,webstorm&theme=light&perline=16)
 
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ahmed-Salem-Null&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![](https://github-readme-stats.shion.dev/api/?username=Ahmed-Salem-Null&theme=dark)
 
